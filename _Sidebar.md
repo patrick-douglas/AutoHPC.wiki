@@ -1,9 +1,11 @@
 ## AutoHPC
 * [Home](https://github.com/patrick-douglas/AutoHPC/wiki)
 * [How to install](https://github.com/patrick-douglas/AutoHPC/wiki/How-to-Install)
+* [How to run](https://github.com/patrick-douglas/AutoHPC/wiki/How-to-run)
+
 # FIXED
 
-* [How to run](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-run)
+* [How to run](https://github.com/patrick-douglas/AutoHPC/wiki/How-to-run)
 * BLAST+ in Seqs-Extractor
     * [BLAST and extract the sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/BLAST-and-extract-the-sequences)
     * [Extract sequences using BLAST result](https://github.com/patrick-douglas/Seqs-Extractor/wiki/Perform-extraction-of-sequences-without-run-a-BLAST-search)
