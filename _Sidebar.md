@@ -1,6 +1,7 @@
 * [Home](https://github.com/patrick-douglas/AutoHPC/wiki)
+* [How to install](https://github.com/patrick-douglas/AutoHPC/wiki/How-to-Install)
 # FIXED
-* [How to install](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-install-Seqs-Extractor)
+
 * [How to run](https://github.com/patrick-douglas/Seqs-Extractor/wiki/How-to-run)
 * BLAST+ in Seqs-Extractor
     * [BLAST and extract the sequences](https://github.com/patrick-douglas/Seqs-Extractor/wiki/BLAST-and-extract-the-sequences)
