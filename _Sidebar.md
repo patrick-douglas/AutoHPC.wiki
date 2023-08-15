@@ -1,3 +1,4 @@
+## AutoHPC
 * [Home](https://github.com/patrick-douglas/AutoHPC/wiki)
 * [How to install](https://github.com/patrick-douglas/AutoHPC/wiki/How-to-Install)
 # FIXED
