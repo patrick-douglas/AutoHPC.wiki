@@ -1,4 +1,4 @@
-# Minimum System Requirements
+## Minimum System Requirements
 	- Linux Debian based operating system (Linux mint is preferred).
 	- Windows Linux Subsystem Running on Windows 11 (Tested on Windows 11 Pro for Workstations)
 	- Internet access is required during installation process
